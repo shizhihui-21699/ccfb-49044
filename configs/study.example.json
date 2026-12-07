@@ -1,0 +1,24 @@
+{
+  "code": "STUDY-001",
+  "name": "XX 注射液 III 期随机双盲安慰剂对照试验",
+  "seed": "MASTER-SECRET-SEED-2026-ROTATE-PER-STUDY",
+  "block_sizes": [2, 4],
+  "groups": [
+    {"code": "A", "name": "试验药"},
+    {"code": "B", "name": "对照药"}
+  ],
+  "age_bands": [
+    {"code": "ADULT",   "name": "18-64 岁", "min_age": 18, "max_age": 64},
+    {"code": "ELDERLY", "name": "65 岁及以上", "min_age": 65, "max_age": 200}
+  ],
+  "sites": [
+    {"code": "S01", "name": "北京某三甲医院 GCP 中心"},
+    {"code": "S02", "name": "上海某三甲医院 GCP 中心"}
+  ],
+  "visits": [
+    {"seq": 1, "code": "V1", "name": "筛选/基线入组", "day": 0,  "window_before": 0, "window_after": 1},
+    {"seq": 2, "code": "V2", "name": "第 7 天访视",     "day": 7,  "window_before": 1, "window_after": 2},
+    {"seq": 3, "code": "V3", "name": "第 14 天访视",    "day": 14, "window_before": 1, "window_after": 2},
+    {"seq": 4, "code": "V4", "name": "第 28 天结束访视", "day": 28, "window_before": 2, "window_after": 3}
+  ]
+}

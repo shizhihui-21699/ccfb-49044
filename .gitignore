@@ -16,3 +16,8 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# runtime SQLite files
+*.db
+*.db-wal
+*.db-shm
